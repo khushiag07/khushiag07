@@ -1,4 +1,4 @@
-# 💫 About Me:
+## 💫 About Me:
 Hi there! I’m a passionate learner and developer who loves turning ideas into code and exploring new technologies. I enjoy building projects, solving problems, and continuously improving my skills.<br> I’m currently working on: Data Structures & Algorithms, Python projects, and web-based applications<br> I’m looking to collaborate on: Open-source projects, beginner-friendly dev projects, and hackathons<br> I’m looking for help with: Advanced DSA concepts and real-world project architecture<br> I’m currently learning: Data Science, GitHub workflows, and modern development tools<br> Ask me about: Python, basics of Data Science, Git & GitHub<br> Fun fact: I enjoy learning late at night—it’s when my productivity peaks .
 
 
